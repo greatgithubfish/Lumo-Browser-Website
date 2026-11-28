@@ -1954,3 +1954,76 @@ html[lang="en"] :is(main h2, .support-hero h1) {
     font-size: 11px;
   }
 }
+
+.release-preview {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 5vw, 64px);
+  align-items: center;
+  padding-block: clamp(32px, 5vw, 64px);
+  border-block: 1px solid var(--line);
+  margin-bottom: clamp(24px, 4vw, 48px);
+}
+
+.preview-cover {
+  display: block;
+  overflow: hidden;
+  color: var(--ink);
+  background: var(--band);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  text-decoration: none;
+}
+.preview-cover img {
+  width: 100%;
+}
+.preview-cover:hover {
+  border-color: var(--brand);
+}
+.preview-play-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.preview-play-label > [aria-hidden] {
+  color: var(--brand);
+  font-size: 12px;
+}
+
+.preview-player {
+  max-width: calc(100% - 24px);
+  max-height: calc(100% - 24px);
+  padding: 12px;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.preview-player::backdrop {
+  background: rgb(0 0 0 / 82%);
+}
+.preview-player form {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+.preview-player button {
+  min-height: 44px;
+  padding: 8px 16px;
+}
+.preview-player video {
+  width: min(500px, calc((100dvh - 112px) * 0.75));
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  background: #0d0c14;
+  border-radius: 10px;
+}
+
+@media (max-width: 760px) {
+  .release-preview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

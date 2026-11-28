@@ -159,6 +159,7 @@
       if (!raw || raw.startsWith("#") || /^(?:https?:|mailto:)/.test(raw))
         return;
       const url = new URL(raw, location.href);
+      if (!url.pathname.endsWith(".html")) return;
       url.searchParams.set("lang", language);
       link.setAttribute(
         "href",
@@ -186,10 +187,10 @@
       language === "zh"
         ? support
           ? "Lumo 使用指南与 6.6 新功能：空间、用户脚本、扩展、密码、书签、iCloud 同步与 Apple Watch。"
-          : "Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。独立登录空间、扩展与用户脚本、阅读与翻译，以及 6.6 新功能。"
+          : "Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。抢先看 Lumo 7.0 的内置输入法，支持 iPad 外接键盘中文输入、中英混打和边打边译。"
         : support
           ? "Lumo guides and the 6.6 update: spaces, userscripts, extensions, passwords, bookmarks, iCloud sync and Apple Watch."
-          : "Your browser. Your kind of space. Explore Lumo for iPhone and iPad: separate sign-ins, extensions, userscripts and the 6.6 update.";
+          : "Meet the built-in input method coming in Lumo 7.0. Type in Chinese and English with an external iPad keyboard and translate as you type.";
     document
       .querySelector('meta[name="description"]')
       ?.setAttribute("content", description);
@@ -291,6 +292,17 @@
   document
     .querySelectorAll('[name="password-demo"]')
     .forEach((input) => input.addEventListener("change", updateDemos));
+  const previewPlayer = document.querySelector("#preview-7-player");
+  const previewVideo = previewPlayer?.querySelector("video");
+  if (previewPlayer?.showModal && previewVideo) {
+    document.querySelector("#preview-7-play")?.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      previewPlayer.showModal();
+      previewVideo.play().catch(() => {});
+    });
+    previewPlayer.addEventListener("close", () => previewVideo.pause());
+  }
   // A recording plays only on request, and stops spending resources in a hidden tab.
   document.addEventListener("visibilitychange", () => {
     if (document.hidden)

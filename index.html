@@ -10,13 +10,13 @@
     <meta name="theme-color" content="#14141a" />
     <meta
       name="description"
-      content="Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。独立登录空间、扩展与用户脚本、阅读与翻译，以及 6.6 新功能。"
+      content="Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。抢先看 Lumo 7.0 的内置输入法，支持 iPad 外接键盘中文输入、中英混打和边打边译。"
     />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Lumo · 你的浏览，由你定义。" />
     <meta
       property="og:description"
-      content="把账号、工具和灵感，放进属于你的浏览空间。探索 Lumo 与 6.6 新功能。"
+      content="Lumo 7.0 敬请期待。抢先看 iPad 外接键盘上的中文输入、中英混打和边打边译。"
     />
     <meta
       property="og:url"
@@ -24,8 +24,10 @@
     />
     <meta
       property="og:image"
-      content="https://greatgithubfish.github.io/Lumo-Browser-Website/assets/lumo-ipad-real.webp"
+      content="https://greatgithubfish.github.io/Lumo-Browser-Website/assets/videos/lumo70-input-method-cover.png"
     />
+    <meta property="og:image:width" content="1440" />
+    <meta property="og:image:height" content="1080" />
     <meta name="twitter:card" content="summary_large_image" />
     <title>Lumo · 你的浏览，由你定义。</title>
     <link rel="icon" href="favicon.svg" />
@@ -39,8 +41,8 @@
           document.documentElement.dataset.palette = palette;
       } catch {}
     </script>
-    <link rel="stylesheet" href="assets/website.css?v=66-dot" />
-    <script defer src="assets/site.js?v=66-dot"></script>
+    <link rel="stylesheet" href="assets/website.css?v=70-preview" />
+    <script defer src="assets/site.js?v=70-preview"></script>
   </head>
   <body data-page="home">
     <a
@@ -161,12 +163,12 @@
       <section class="hero shell">
         <div class="hero-copy">
           <a
-            data-zh='&lt;span class="status-dot"&gt;&lt;/span&gt; 6.6 新功能 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;'
-            data-en='&lt;span class="status-dot"&gt;&lt;/span&gt; New in 6.6 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;'
-            href="#whats-new"
+            data-zh='&lt;span class="status-dot"&gt;&lt;/span&gt; 7.0 敬请期待 &lt;span aria-hidden="true"&gt;↓&lt;/span&gt;'
+            data-en='&lt;span class="status-dot"&gt;&lt;/span&gt; 7.0 coming soon &lt;span aria-hidden="true"&gt;↓&lt;/span&gt;'
+            href="#preview-7"
             class="release-link"
-            ><span class="status-dot"></span> 6.6 新功能
-            <span aria-hidden="true">↗</span></a
+            ><span class="status-dot"></span> 7.0 敬请期待
+            <span aria-hidden="true">↓</span></a
           >
           <h1
             data-zh='&lt;span class="dot-title"&gt;Lumo Browser&lt;span class="dot"&gt;.&lt;/span&gt;&lt;/span&gt;&lt;span class="hero-subtitle"&gt;为 iPhone 与 iPad 而造&lt;/span&gt;'
@@ -296,6 +298,68 @@
             </figcaption>
           </figure>
         </div>
+      </section>
+      <section id="preview-7" class="shell section release-preview" aria-labelledby="preview-7-title">
+        <div class="feature-copy">
+          <p class="eyebrow" data-zh="7.0 敬请期待" data-en="7.0 COMING SOON">
+            7.0 敬请期待
+          </p>
+          <h2 id="preview-7-title" data-zh="Lumo 输入法" data-en="Lumo Input Method">
+            Lumo 输入法
+          </h2>
+          <p
+            class="feature-lead"
+            data-zh="在 iPad 上接入妙控键盘或其他外接键盘，就能在 Lumo 里输入中文。中英混打，边打边译。"
+            data-en="Type in Chinese inside Lumo with a Magic Keyboard or another external iPad keyboard. Mix Chinese and English and translate as you type."
+          >
+            在 iPad 上接入妙控键盘或其他外接键盘，就能在 Lumo 里输入中文。中英混打，边打边译。
+          </p>
+        </div>
+        <a
+          id="preview-7-play"
+          class="preview-cover"
+          href="assets/videos/lumo70-input-method.mp4"
+          aria-haspopup="dialog"
+          aria-controls="preview-7-player"
+        >
+          <img
+            src="assets/videos/lumo70-input-method-cover.png"
+            width="1440"
+            height="1080"
+            decoding="async"
+            alt="Lumo 输入法在 iPad 上的候选词和实时翻译界面"
+            data-alt-zh="Lumo 输入法在 iPad 上的候选词和实时翻译界面"
+            data-alt-en="Lumo Input Method on iPad showing word suggestions and live translation"
+          />
+          <span class="preview-play-label">
+            <span aria-hidden="true">▶</span>
+            <span data-zh="播放预告 · 28 秒" data-en="Play preview · 28 seconds">播放预告 · 28 秒</span>
+          </span>
+        </a>
+        <dialog id="preview-7-player" class="preview-player" aria-labelledby="preview-7-title">
+          <form method="dialog">
+            <button type="submit" class="button secondary" autofocus
+              data-zh="关闭视频" data-en="Close video">关闭视频</button>
+          </form>
+          <video
+            controls
+            playsinline
+            preload="none"
+            width="1080"
+            height="1440"
+            aria-label="Lumo 7.0 输入法预告"
+            data-aria-zh="Lumo 7.0 输入法预告"
+            data-aria-en="Lumo 7.0 Input Method preview with Chinese on-screen text"
+          >
+            <source src="assets/videos/lumo70-input-method.mp4" type="video/mp4" />
+            <a
+              href="assets/videos/lumo70-input-method.mp4"
+              data-zh="打开预告视频"
+              data-en="Open the preview video"
+              >打开预告视频</a
+            >
+          </video>
+        </dialog>
       </section>
       <div class="shell feature-rail">
         <div>

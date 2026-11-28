@@ -10,6 +10,8 @@ The bilingual marketing site and user guide for Lumo Browser, published with Git
 
 `index.html` presents the browser, an interactive tour with real iPad and iPhone screenshots, three switchable website palettes, feature illustrations, the 6.6 update, the existing Page Shockwave recording, and the 6.0–6.5 release archive.
 
+The homepage also previews the Lumo 7.0 input method with a 4:3 campaign cover and a 28-second video. The cover also appears when the homepage is shared.
+
 `support.html` retains the existing guide anchors and adds 6.6 instructions for scripts, private extension permissions, password autofill, bookmarks, iCloud sync and automatic Picture in Picture. Search, Chinese/English switching and light/dark appearance are shared through `assets/site.js` and `assets/website.css`.
 
 The illustrative controls do not connect to accounts or read passwords. The recording plays on request and pauses when the document is hidden. No frontend build or third-party runtime is needed.
