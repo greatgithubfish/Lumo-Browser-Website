@@ -122,6 +122,13 @@
             : "Fill using the passwords you save in Lumo.";
     }
   }
+  const noteToggle = document.querySelector("#note-toggle");
+  noteToggle?.addEventListener("click", () => {
+    const saved = noteToggle.closest(".note-demo").classList.toggle("saved");
+    noteToggle.children[0].hidden = saved;
+    noteToggle.children[1].hidden = !saved;
+  });
+
   function applyLanguage(updateURL = false) {
     root.lang = language === "zh" ? "zh-Hans" : "en";
     document
@@ -186,11 +193,11 @@
     const description =
       language === "zh"
         ? support
-          ? "Lumo 使用指南与 6.6 新功能：空间、用户脚本、扩展、密码、书签、iCloud 同步与 Apple Watch。"
-          : "Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。抢先看 Lumo 7.0 的内置输入法，支持 iPad 外接键盘中文输入、中英混打和边打边译。"
+          ? "Lumo 使用指南：7.2 网页摘录与同步、iPhone 和 iPad 操作、灯塔背景、输入法、扩展与用户脚本。"
+          : "Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。试试 7.2 网页摘录演示，了解 iCloud 云盘同步、页内查找和缩放。"
         : support
-          ? "Lumo guides and the 6.6 update: spaces, userscripts, extensions, passwords, bookmarks, iCloud sync and Apple Watch."
-          : "Meet the built-in input method coming in Lumo 7.0. Type in Chinese and English with an external iPad keyboard and translate as you type.";
+          ? "Lumo guides for Page Notes, iCloud Drive, iPhone and iPad controls, Lighthouse, Chinese input and extensions."
+          : "Explore Lumo for iPhone and iPad. Try the 7.2 Page Notes demo and discover iCloud Drive sync, Find on Page and zoom.";
     document
       .querySelector('meta[name="description"]')
       ?.setAttribute("content", description);

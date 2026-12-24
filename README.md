@@ -8,11 +8,9 @@ The bilingual marketing site and user guide for Lumo Browser, published with Git
 
 ## Content
 
-`index.html` presents the browser, an interactive tour with real iPad and iPhone screenshots, three switchable website palettes, feature illustrations, the 6.6 update, the existing Page Shockwave recording, and the 6.0–6.5 release archive.
+`index.html` presents the browser, an interactive tour with real iPad and iPhone screenshots, three switchable website palettes, feature illustrations, a bilingual 7.2 Page Notes demo, the input method and Page Shockwave recordings, and a release archive through 7.1. The sharing image is the iPad screenshot.
 
-The homepage also previews the Lumo 7.0 input method with a 4:3 campaign cover and a 28-second video. The cover also appears when the homepage is shared.
-
-`support.html` retains the existing guide anchors and adds 6.6 instructions for scripts, private extension permissions, password autofill, bookmarks, iCloud sync and automatic Picture in Picture. Search, Chinese/English switching and light/dark appearance are shared through `assets/site.js` and `assets/website.css`.
+`support.html` retains the existing guide anchors. The 7.2 preview covers excerpts, iCloud Drive, bookmarks, device layouts, zoom, keyboard input and start page backgrounds. Search, language switching and appearance are shared through `assets/site.js` and `assets/website.css`.
 
 The illustrative controls do not connect to accounts or read passwords. The recording plays on request and pauses when the document is hidden. No frontend build or third-party runtime is needed.
 
@@ -26,7 +24,7 @@ Open `http://127.0.0.1:8666/`. Use `?lang=zh` or `?lang=en` to choose a language
 
 ## Release status
 
-The Chinese App Store listing reports version **6.6** as of 2026-11-27. Historical 6.5 references identify the original recording and release notes.
+7.2 is labelled as a preview until it goes live. The demo uses sample text and never saves user data.
 
 ## Deployment and verification
 

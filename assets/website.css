@@ -2027,3 +2027,50 @@ html[lang="en"] :is(main h2, .support-hero h1) {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Page Notes: keep the selected line and control in place in both states. */
+.notes-sync {
+  margin: 1em 0;
+  line-height: 1.65;
+  color: var(--dim);
+}
+.note-demo {
+  padding: clamp(12px, 3vw, 44px);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: radial-gradient(color-mix(in srgb, var(--brand) 30%, transparent) 1px, transparent 1.2px) 0 0 / 10px 10px, var(--tint);
+}
+.note-sheet {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  padding: clamp(14px, 2vw, 32px);
+  border-radius: 16px;
+}
+.note-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.note-bar .icon { width: 20px; height: 20px; color: var(--brand); }
+.note-bar small { margin-left: auto; color: var(--dim); font: 12px var(--mono); }
+.note-body { padding-block: 20px; line-height: 1.7; }
+.note-body p { color: var(--dim); margin: 0; font-size: 15px; }
+.note-body mark {
+  display: block;
+  margin-block: 16px;
+  background: var(--tint);
+  color: var(--ink);
+  font: 500 clamp(18px, 1.8vw, 24px)/1.55 Georgia, "Songti SC", serif;
+  padding: 10px 14px;
+  border-left: 3px solid var(--brand);
+}
+.note-context { display: grid; }
+.note-context p { grid-area: 1 / 1; align-self: center; }
+.note-demo:not(.saved) .note-context p:last-child,
+.note-demo.saved .note-context p:first-child { visibility: hidden; }
+.note-demo.saved .note-body mark { color: var(--brand); }
+#note-toggle { max-width: 100%; font-size: 14px; }
