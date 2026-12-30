@@ -193,11 +193,11 @@
     const description =
       language === "zh"
         ? support
-          ? "Lumo 使用指南：7.2 网页摘录与同步、iPhone 和 iPad 操作、灯塔背景、输入法、扩展与用户脚本。"
-          : "Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。试试 7.2 网页摘录演示，了解 iCloud 云盘同步、页内查找和缩放。"
+          ? "Lumo 使用指南，涵盖 7.3 悬浮播放器预览、超级解码、网页摘录、同步与扩展。"
+          : "Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。抢先体验 7.3 悬浮播放器，了解视频调速、网页摘录和 iCloud 云盘同步。"
         : support
-          ? "Lumo guides for Page Notes, iCloud Drive, iPhone and iPad controls, Lighthouse, Chinese input and extensions."
-          : "Explore Lumo for iPhone and iPad. Try the 7.2 Page Notes demo and discover iCloud Drive sync, Find on Page and zoom.";
+          ? "Preview the Lumo 7.3 floating player and Super Decoder. Find guides to notes, sync and extensions."
+          : "Explore Lumo for iPhone and iPad. Preview the 7.3 floating player and explore Page Notes and iCloud Drive sync.";
     document
       .querySelector('meta[name="description"]')
       ?.setAttribute("content", description);
@@ -299,6 +299,65 @@
   document
     .querySelectorAll('[name="password-demo"]')
     .forEach((input) => input.addEventListener("change", updateDemos));
+  const stage = document.querySelector(".float-stage");
+  if (stage) {
+    const film = stage.querySelector(".float-film");
+    const toggle = document.querySelector("#float-toggle");
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+    let speed = 1;
+    let animations = [];
+    function previewMotion() {
+      animations.forEach((animation) => animation.cancel());
+      if (reduced.matches) return;
+      const timing = { duration: 4800, fill: "forwards" };
+      animations = [
+        film.querySelector(".float-sail").animate(
+          [{ transform: "translateX(0)" }, { transform: "translateX(130px)" }], timing,
+        ),
+        film.querySelector(".float-time").animate(
+          [{ transform: "scaleX(.15)" }, { transform: "scaleX(1)" }], timing,
+        ),
+      ];
+      animations.forEach((animation) => { animation.playbackRate = speed; });
+    }
+    reduced.addEventListener("change", () => animations.forEach((a) => a.cancel()));
+    toggle.addEventListener("click", () => {
+      const small = stage.classList.toggle("floating");
+      toggle.setAttribute("aria-pressed", String(small));
+      toggle.firstElementChild.hidden = small;
+      toggle.lastElementChild.hidden = !small;
+      previewMotion();
+    });
+    const rates = document.querySelectorAll(".float-speeds button");
+    rates.forEach((button) => button.addEventListener("click", () => {
+      rates.forEach((other) => other.setAttribute("aria-pressed", String(button === other)));
+      speed = Number(button.dataset.rate);
+      if (animations.some((a) => a.playState === "running")) {
+        animations.forEach((a) => a.updatePlaybackRate(speed));
+      } else {
+        previewMotion();
+      }
+    }));
+    film.addEventListener("pointerdown", (event) => {
+      if (!stage.classList.contains("floating") || event.button !== 0 || !event.isPrimary) return;
+      film.setPointerCapture(event.pointerId);
+      const box = stage.getBoundingClientRect();
+      const start = film.getBoundingClientRect();
+      const limit = (value) => Math.max(-22, Math.min(22, value));
+      film.onpointermove = (move) => {
+        if (move.pointerId !== event.pointerId) return;
+        film.classList.add("dragging");
+        const x = (start.left - box.left + move.clientX - event.clientX) / box.width;
+        const y = (start.top - box.top + move.clientY - event.clientY) / box.height;
+        film.style.setProperty("--x", limit(x * 100 - 22) + "%");
+        film.style.setProperty("--y", limit(y * 100 - 22) + "%");
+      };
+    });
+    film.addEventListener("lostpointercapture", () => {
+      film.onpointermove = null;
+      film.classList.remove("dragging");
+    });
+  }
   const previewPlayer = document.querySelector("#preview-7-player");
   const previewVideo = previewPlayer?.querySelector("video");
   if (previewPlayer?.showModal && previewVideo) {

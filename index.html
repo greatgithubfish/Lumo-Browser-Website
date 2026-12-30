@@ -10,13 +10,13 @@
     <meta name="theme-color" content="#14141a" />
     <meta
       name="description"
-      content="Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。试试 7.2 网页摘录演示，了解 iCloud 云盘同步、页内查找和缩放。"
+      content="Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。抢先体验 7.3 悬浮播放器，了解视频调速、网页摘录和 iCloud 云盘同步。"
     />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Lumo · 你的浏览，由你定义。" />
     <meta
       property="og:description"
-      content="Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。试试 7.2 网页摘录演示，了解 iCloud 云盘同步、页内查找和缩放。"
+      content="Lumo，适用于 iPhone 与 iPad 的侧边栏浏览器。抢先体验 7.3 悬浮播放器，了解视频调速、网页摘录和 iCloud 云盘同步。"
     />
     <meta
       property="og:url"
@@ -41,8 +41,8 @@
           document.documentElement.dataset.palette = palette;
       } catch {}
     </script>
-    <link rel="stylesheet" href="assets/website.css?v=72-notes" />
-    <script defer src="assets/site.js?v=72-notes"></script>
+    <link rel="stylesheet" href="assets/website.css?v=73-player" />
+    <script defer src="assets/site.js?v=73-player"></script>
   </head>
   <body data-page="home">
     <a
@@ -67,11 +67,11 @@
             class=""
             >探索 Lumo</a
           ><a
-            data-zh="7.2 已上线"
-            data-en="7.2 is available"
+            data-zh="7.3 预览"
+            data-en="7.3 preview"
             href="index.html#whats-new"
             class=""
-            >7.2 已上线</a
+            >7.3 预览</a
           ><a href="index.html#appearance" data-zh="外观" data-en="Appearance"
             >外观</a
           ><a data-zh="使用指南" data-en="Guides" href="support.html" class=""
@@ -163,11 +163,11 @@
       <section class="hero shell">
         <div class="hero-copy">
           <a
-            data-zh='&lt;span class="status-dot"&gt;&lt;/span&gt; 7.2 已上线 &lt;span aria-hidden="true"&gt;↓&lt;/span&gt;'
-            data-en='&lt;span class="status-dot"&gt;&lt;/span&gt; 7.2 is available &lt;span aria-hidden="true"&gt;↓&lt;/span&gt;'
+            data-zh='&lt;span class="status-dot"&gt;&lt;/span&gt; 7.3 预览 &lt;span aria-hidden="true"&gt;↓&lt;/span&gt;'
+            data-en='&lt;span class="status-dot"&gt;&lt;/span&gt; 7.3 preview &lt;span aria-hidden="true"&gt;↓&lt;/span&gt;'
             href="#whats-new"
             class="release-link"
-            ><span class="status-dot"></span> 7.2 已上线
+            ><span class="status-dot"></span> 7.3 预览
             <span aria-hidden="true">↓</span></a
           >
           <h1
@@ -299,7 +299,57 @@
           </figure>
         </div>
       </section>
-      <section id="whats-new" class="shell section release-preview" aria-labelledby="notes-title">
+      <section id="whats-new" class="shell section release-preview" aria-labelledby="player-title">
+        <div class="feature-copy">
+          <p class="eyebrow" data-zh="LUMO 7.3 · 功能预览" data-en="LUMO 7.3 · PREVIEW">LUMO 7.3 · 功能预览</p>
+          <h2 id="player-title" data-zh="边看视频，边逛网页。" data-en="Keep watching as you browse.">边看视频，边逛网页。</h2>
+          <p class="feature-lead" data-zh="用 Lumo Pro 打开悬浮播放器，把视频拖到顺手的位置。双指缩放小窗，长按左右滑动调速，松手恢复原速。" data-en="With Lumo Pro, drag a video out of the way and pinch to resize it. Hold and slide to change speed, then release to return to your previous speed.">用 Lumo Pro 打开悬浮播放器，把视频拖到顺手的位置。双指缩放小窗，长按左右滑动调速，松手恢复原速。</p>
+          <p class="notes-sync" data-zh="适用于支持的网页。普通浏览模式下，部分视频还可切换到「超级解码」。" data-en="Available on supported pages. Some videos also support Super Decoder in regular browsing.">适用于支持的网页。普通浏览模式下，部分视频还可切换到「超级解码」。</p>
+          <a class="text-link" href="support.html#new-in-73" data-zh="查看 7.3 使用指南 →" data-en="Explore the 7.3 guide →">查看 7.3 使用指南 →</a>
+        </div>
+        <div class="float-demo">
+          <div class="note-bar">
+            <span data-zh="悬浮播放器" data-en="Floating player">悬浮播放器</span>
+            <small data-zh="互动演示" data-en="Interactive demo">互动演示</small>
+          </div>
+          <div class="float-stage">
+            <div class="float-paper" aria-hidden="true">
+              <b>LUMO JOURNAL</b>
+              <strong data-zh="日落时分" data-en="At sunset">日落时分</strong>
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <div class="float-film" aria-hidden="true">
+              <svg viewBox="0 0 480 270" width="100%" height="100%">
+                <defs>
+                  <linearGradient id="dusk" x2=".25" y2="1"><stop stop-color="#403480"/><stop offset=".46" stop-color="#db618d"/><stop offset=".76" stop-color="#ffb16c"/><stop offset="1" stop-color="#763b83"/></linearGradient>
+                  <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#dd7398"/><stop offset="1" stop-color="#392766"/></linearGradient>
+                </defs>
+                <rect width="480" height="270" fill="url(#dusk)"/>
+                <circle cx="312" cy="117" r="48" fill="#ffe399"/>
+                <path fill="#854278" d="M0 80L59 111 101 83 157 133 195 124 259 158 292 148 322 159 415 97 480 139V182H0Z"/>
+                <path fill="#492e6e" d="M0 98L77 147 116 136 205 163 246 152 307 177 396 142 480 91V189H0Z"/>
+                <path fill="url(#sea)" d="M0 174H480V270H0Z"/>
+                <path stroke="#ffd798" stroke-width="3" stroke-linecap="round" d="M280 176h65m-53 6h45m-55 7h40m-24 8h35m-54 10h23m9 0h16m-27 11h35m-68 11h50m-18 16h35"/>
+                <g class="float-sail"><path fill="#fff5dd" d="M181 144v53h-30Zm5 15 15 38h-15Z"/><path fill="#271d4c" d="M147 201h59l-10 8h-40Z"/></g>
+                <path fill="#191738" d="M0 167q44 10 76 50l79 23 92 30H0ZM480 186l-75 40-17 1-72 43h164Z"/>
+              </svg>
+              <div class="float-time"></div>
+            </div>
+          </div>
+          <div class="float-actions">
+            <button type="button" class="button primary" id="float-toggle" aria-pressed="false">
+              <span data-zh="试试小窗" data-en="Float video">试试小窗</span>
+              <span hidden data-zh="还原画面" data-en="Restore video">还原画面</span>
+            </button>
+            <div class="float-speeds" role="group" aria-label="演示倍速" data-aria-zh="演示倍速" data-aria-en="Demo speed">
+              <button type="button" aria-pressed="true" data-rate="1">1×</button>
+              <button type="button" aria-pressed="false" data-rate="2">2×</button>
+              <button type="button" aria-pressed="false" data-rate="4">4×</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="page-notes" class="shell section release-preview" aria-labelledby="notes-title">
         <div class="feature-copy">
           <p class="eyebrow" data-zh="LUMO 7.2 · 已上线" data-en="LUMO 7.2 · AVAILABLE">LUMO 7.2 · 已上线</p>
           <h2 id="notes-title" data-zh="从笔记回到原文。" data-en="From a note back to the page.">从笔记回到原文。</h2>
@@ -1308,6 +1358,10 @@
           <details>
             <summary><span class="version-label">7.1</span><span data-zh="灯塔照亮起始页" data-en="A lighthouse on your start page">灯塔照亮起始页</span><span class="archive-plus" aria-hidden="true">+</span></summary>
             <ul><li data-zh="灯塔的光束扫过时，图标和文字化作彩色字符。网页批注随原文滚动。" data-en="A lighthouse beam turns icons and text into colourful characters. Annotations scroll with the page.">灯塔的光束扫过时，图标和文字化作彩色字符。网页批注随原文滚动。</li></ul>
+          </details>
+          <details>
+            <summary><span class="version-label">7.2</span><span data-zh="从笔记回到原文" data-en="Back to the source">从笔记回到原文</span><span class="archive-plus" aria-hidden="true">+</span></summary>
+            <ul><li><a href="#page-notes" data-zh="试试网页摘录，了解 iCloud 云盘同步。" data-en="Try Page Notes and explore iCloud Drive sync.">试试网页摘录，了解 iCloud 云盘同步。</a></li></ul>
           </details>
         </div>
       </section>

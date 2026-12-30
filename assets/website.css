@@ -2074,3 +2074,63 @@ html[lang="en"] :is(main h2, .support-hero h1) {
 .note-demo.saved .note-context p:first-child { visibility: hidden; }
 .note-demo.saved .note-body mark { color: var(--brand); }
 #note-toggle { max-width: 100%; font-size: 14px; }
+
+/* Floating player preview */
+.float-demo {
+  padding: clamp(12px, 2vw, 24px);
+  border-radius: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.float-stage {
+  position: relative;
+  aspect-ratio: 16/9;
+  margin: 16px 0;
+  overflow: hidden;
+  background: var(--tint);
+  border-radius: 14px;
+}
+.float-paper { padding: 6%; }
+.float-paper b { color: var(--brand); font: 12px var(--mono); }
+.float-paper strong { display: block; margin: 3% 0 5%; font-size: clamp(18px,2.5vw,32px); }
+.float-paper i { display: block; width: 36%; height: 6px; margin-top: 3%; border-radius: 6px; background: var(--line); }
+.float-paper i:last-child { width: 22%; }
+.float-film {
+  position: absolute;
+  inset: 0;
+  transform-origin: center;
+  overflow: hidden;
+  border-radius: inherit;
+  background: #191738;
+  box-shadow: 0 8px 24px #14103340;
+  transition: transform .48s cubic-bezier(.2,.75,.2,1);
+}
+.float-stage.floating .float-film {
+  transform: translate(var(--x, 19%), var(--y, 17%)) scale(.56);
+  touch-action: none;
+  cursor: grab;
+}
+.float-film.dragging { transition: none; cursor: grabbing; }
+.float-time {
+  position: absolute;
+  inset: auto 5% 6%;
+  height: 3px;
+  transform-origin: left;
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.float-actions,.float-speeds { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+.float-actions { flex-wrap: wrap; gap: 8px; }
+.float-actions .button { font-size: 14px; padding: 0 14px; min-height: 42px; }
+.float-speeds button {
+  background: transparent;
+  border: 0;
+  font: 14px var(--mono);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.float-speeds button[aria-pressed="true"] { background: var(--tint); color: var(--brand); }

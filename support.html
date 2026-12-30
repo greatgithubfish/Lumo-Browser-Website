@@ -10,7 +10,7 @@
     <meta name="theme-color" content="#fafafa" />
     <meta
       name="description"
-      content="Lumo 使用指南：7.2 网页摘录与同步、iPhone 和 iPad 操作、灯塔背景、输入法、扩展与用户脚本。"
+      content="Lumo 使用指南，涵盖 7.3 悬浮播放器预览、超级解码、网页摘录、同步与扩展。"
     />
     <title>Lumo · 支持与使用指南</title>
     <link rel="icon" href="favicon.svg" />
@@ -24,8 +24,8 @@
           document.documentElement.dataset.palette = palette;
       } catch {}
     </script>
-    <link rel="stylesheet" href="assets/website.css?v=72-notes" />
-    <script defer src="assets/site.js?v=72-notes"></script>
+    <link rel="stylesheet" href="assets/website.css?v=73-player" />
+    <script defer src="assets/site.js?v=73-player"></script>
   </head>
   <body data-page="support">
     <a
@@ -50,11 +50,11 @@
             class=""
             >探索 Lumo</a
           ><a
-            data-zh="7.2 已上线"
-            data-en="7.2 is available"
+            data-zh="7.3 预览"
+            data-en="7.3 preview"
             href="index.html#whats-new"
             class=""
-            >7.2 已上线</a
+            >7.3 预览</a
           ><a data-zh="使用指南" data-en="Guides" href="support.html" class=""
             >使用指南</a
           >
@@ -124,6 +124,7 @@
         <aside class="help-nav">
           <p data-zh="使用说明" data-en="IN THIS GUIDE">使用说明</p>
           <nav aria-label="Help topics">
+            <a href="#new-in-73" data-zh="7.3 预览" data-en="7.3 preview">7.3 预览</a>
             <a href="#new-in-72" data-zh="7.2 新功能" data-en="What’s new in 7.2">7.2 新功能</a>
             <a
               data-zh="6.6 新功能"
@@ -196,6 +197,32 @@
           </nav>
         </aside>
         <div id="help-content">
+          <section id="new-in-73" class="help-section">
+            <h2 data-zh="7.3 预览 · 悬浮播放器" data-en="7.3 preview · Floating player">7.3 预览 · 悬浮播放器</h2>
+            <p class="guide-notice" data-zh="7.3 尚未上线。以下视频功能需要 Lumo Pro，目前的 7.2 版本暂不提供。" data-en="Version 7.3 is coming soon. These video features require Lumo Pro and are not available in 7.2.">7.3 尚未上线。以下视频功能需要 Lumo Pro，目前的 7.2 版本暂不提供。</p>
+            <div class="faq-list">
+              <details>
+                <summary data-zh="怎么打开视频小窗？" data-en="How do I open the floating player?">怎么打开视频小窗？</summary>
+                <p data-zh="在支持的网页上播放视频，打开工具栏的「视频控制」，选择「Lumo 悬浮播放器」。拖动小窗可以移动位置，双指捏合或张开可以调整大小。" data-en="Play a video on a supported page, open Video Controls in the toolbar and choose Lumo Floating Player. Drag to move the window or pinch to resize it.">在支持的网页上播放视频，打开工具栏的「视频控制」，选择「Lumo 悬浮播放器」。拖动小窗可以移动位置，双指捏合或张开可以调整大小。</p>
+              </details>
+              <details>
+                <summary data-zh="能自动弹出小窗吗？" data-en="Can the player open automatically?">能自动弹出小窗吗？</summary>
+                <p data-zh="在「视频控制」里启用「自动开启悬浮播放器」。支持的网页播放有声视频时会弹出小窗。若想跳过某个网站，勾选「本站不自动开启小窗」。" data-en="Enable Auto-open floating player in Video Controls. On supported pages, videos playing with sound can open in a small window. Choose Never auto-open on this site to exclude a site.">在「视频控制」里启用「自动开启悬浮播放器」。支持的网页播放有声视频时会弹出小窗。若想跳过某个网站，勾选「本站不自动开启小窗」。</p>
+              </details>
+              <details>
+                <summary data-zh="如何调速、快进和快退？" data-en="How do I change speed or skip ahead?">如何调速、快进和快退？</summary>
+                <p data-zh="长按小窗并左右滑动，松手恢复原速。可选倍速最高为 16 倍，实际速度取决于视频和播放器。双击左侧快退 10 秒，双击右侧快进 10 秒。" data-en="Hold the player and slide left or right. Release to restore the previous speed. Choose up to 16× where playback supports it. Double-tap the left or right side to skip back or ahead 10 seconds.">长按小窗并左右滑动，松手恢复原速。可选倍速最高为 16 倍，实际速度取决于视频和播放器。双击左侧快退 10 秒，双击右侧快进 10 秒。</p>
+              </details>
+              <details>
+                <summary data-zh="为什么有些视频不能用超级解码？" data-en="Why is Super Decoder unavailable for some videos?">为什么有些视频不能用超级解码？</summary>
+                <p data-zh="在普通浏览模式下，轻点小窗显示控制栏，再点「超级解码」或芯片图标。此功能需要可直接播放的视频地址，不支持受保护的视频。无痕模式下不显示解码切换按钮。" data-en="In regular browsing, tap the player to reveal its controls, then tap Super Decoder or the chip icon. It needs a direct video URL and cannot play protected content. The decoder switch is hidden in Private Browsing.">在普通浏览模式下，轻点小窗显示控制栏，再点「超级解码」或芯片图标。此功能需要可直接播放的视频地址，不支持受保护的视频。无痕模式下不显示解码切换按钮。</p>
+              </details>
+              <details>
+                <summary data-zh="iPhone Duo 展开后如何快速开合侧栏？" data-en="How do I toggle the sidebar on an unfolded iPhone Duo?">iPhone Duo 展开后如何快速开合侧栏？</summary>
+                <p data-zh="轻点网页左下角的侧栏按钮即可开合，也可以使用顶部的按钮。7.3 还优化了展开时的视频缩放、全屏切换，以及首次打开书签库和历史记录时的响应。" data-en="Tap the sidebar button at the bottom left of a webpage or use the toolbar button. Version 7.3 also improves video resizing and fullscreen transitions, and reduces delays when opening bookmarks and history for the first time.">轻点网页左下角的侧栏按钮即可开合，也可以使用顶部的按钮。7.3 还优化了展开时的视频缩放、全屏切换，以及首次打开书签库和历史记录时的响应。</p>
+              </details>
+            </div>
+          </section>
           <section id="new-in-72" class="help-section">
             <h2 data-zh="7.2 新功能" data-en="What’s new in 7.2">7.2 新功能</h2>
             <p class="guide-notice" data-zh="以下功能适用于 Lumo 7.2。请先在 App Store 更新。" data-en="These features are available in Lumo 7.2. Update in the App Store first.">以下功能适用于 Lumo 7.2。请先在 App Store 更新。</p>
